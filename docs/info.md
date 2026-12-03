@@ -13,8 +13,8 @@ This parking lot has 3 spaces, and as they get used, the LEDs change from green 
 
 ## How to test
 
-Explain how to use your project
+The circuit processes the signals through logic gates and generates five outputs: three individual indicators to show the availability of the spaces and two general signals that determine whether access to the parking lot should remain enabled or blocked. In the physical implementation, the switches will be replaced by inductive and capacitive proximity sensors, which are responsible for detecting the presence of vehicles. Likewise, it is planned to replace the general indicators with a servo motor that operates an access barrier, allowing entry when spaces are available and blocking it when all three spaces are occupied. The circuit validation will be carried out by applying the eight possible combinations of the three digital inputs, checking that the outputs match the occupancy condition of each space. Afterwards, integration tests with the sensors and the access mechanism will be conducted.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+It is planned that instead of using switches to activate the gates, capacitive and inductive sensors will be used to turn the gates on or off and provide a more accurate reading of occupied or unoccupied spaces (red LED or green LED). Finally, for the exits, it is planned to use servo motors or stepper motors to indicate when a space is available or not, in addition to sending an occupied signal to the responsible staff through warnings on the equipment being used and indicating from outside the parking lot through LED or LCD panels, small buzzers, or similarly, LED lights.
